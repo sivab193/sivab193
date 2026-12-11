@@ -20,11 +20,11 @@
 <text x="472" y="117" font-size="13" fill="#333333">Private</text>
 <circle cx="548" cy="113" r="4" fill="#3D6117"/>
 <text x="560" y="117" font-size="13" fill="#333333">TeX</text>
-<text x="836" y="117" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:0.90s">194,681</text>
+<text x="836" y="117" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:0.90s">195,521</text>
 <text x="24" y="153" font-size="13" fill="#237893">2</text>
 <text x="44" y="153" font-size="13.5" fill="#333333">home-dashboard</text>
 <rect x="256" y="140.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="140.5" width="0" height="15" rx="7.5" fill="#f1e05a"><animate attributeName="width" begin="0.54s" dur="0.8s" from="0" to="194" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;194"/></rect>
+<rect x="256" y="140.5" width="0" height="15" rx="7.5" fill="#f1e05a"><animate attributeName="width" begin="0.54s" dur="0.8s" from="0" to="193" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;193"/></rect>
 <text x="472" y="153" font-size="13" fill="#333333">Public</text>
 <circle cx="548" cy="149" r="4" fill="#f1e05a"/>
 <text x="560" y="153" font-size="13" fill="#333333">JavaScript</text>
@@ -32,7 +32,7 @@
 <text x="24" y="189" font-size="13" fill="#237893">3</text>
 <text x="44" y="189" font-size="13.5" fill="#333333">cloudclip</text>
 <rect x="256" y="176.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="176.5" width="0" height="15" rx="7.5" fill="#e34c26"><animate attributeName="width" begin="0.68s" dur="0.8s" from="0" to="189" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;189"/></rect>
+<rect x="256" y="176.5" width="0" height="15" rx="7.5" fill="#e34c26"><animate attributeName="width" begin="0.68s" dur="0.8s" from="0" to="188" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;188"/></rect>
 <text x="472" y="189" font-size="13" fill="#333333">Public</text>
 <circle cx="548" cy="185" r="4" fill="#e34c26"/>
 <text x="560" y="189" font-size="13" fill="#333333">HTML</text>
@@ -40,7 +40,7 @@
 <text x="24" y="225" font-size="13" fill="#237893">4</text>
 <text x="44" y="225" font-size="13.5" fill="#333333">SurveyBuilderLLM/app</text>
 <rect x="256" y="212.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="212.5" width="0" height="15" rx="7.5" fill="#3178c6"><animate attributeName="width" begin="0.82s" dur="0.8s" from="0" to="100" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;100"/></rect>
+<rect x="256" y="212.5" width="0" height="15" rx="7.5" fill="#3178c6"><animate attributeName="width" begin="0.82s" dur="0.8s" from="0" to="99" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;99"/></rect>
 <text x="472" y="225" font-size="13" fill="#333333">Private</text>
 <circle cx="548" cy="221" r="4" fill="#3178c6"/>
 <text x="560" y="225" font-size="13" fill="#333333">TypeScript</text>
@@ -48,7 +48,7 @@
 <text x="24" y="261" font-size="13" fill="#237893">5</text>
 <text x="44" y="261" font-size="13.5" fill="#333333">movies-tracker</text>
 <rect x="256" y="248.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="248.5" width="0" height="15" rx="7.5" fill="#3178c6"><animate attributeName="width" begin="0.96s" dur="0.8s" from="0" to="82" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;82"/></rect>
+<rect x="256" y="248.5" width="0" height="15" rx="7.5" fill="#3178c6"><animate attributeName="width" begin="0.96s" dur="0.8s" from="0" to="81" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;81"/></rect>
 <text x="472" y="261" font-size="13" fill="#333333">Public</text>
 <circle cx="548" cy="257" r="4" fill="#3178c6"/>
 <text x="560" y="261" font-size="13" fill="#333333">TypeScript</text>
@@ -72,7 +72,7 @@
 <text x="24" y="369" font-size="13" fill="#237893">8</text>
 <text x="44" y="369" font-size="13.5" fill="#333333">chennai-transit-3d</text>
 <rect x="256" y="356.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="356.5" width="0" height="15" rx="7.5" fill="#f1e05a"><animate attributeName="width" begin="1.38s" dur="0.8s" from="0" to="58" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;58"/></rect>
+<rect x="256" y="356.5" width="0" height="15" rx="7.5" fill="#f1e05a"><animate attributeName="width" begin="1.38s" dur="0.8s" from="0" to="57" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;57"/></rect>
 <text x="472" y="369" font-size="13" fill="#333333">Public</text>
 <circle cx="548" cy="365" r="4" fill="#f1e05a"/>
 <text x="560" y="369" font-size="13" fill="#333333">JavaScript</text>
@@ -93,5 +93,5 @@
 <circle cx="548" cy="437" r="4" fill="#3178c6"/>
 <text x="560" y="441" font-size="13" fill="#333333">TypeScript</text>
 <text x="836" y="441" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:2.16s">35,310</text>
-<text x="24" y="484" font-size="12" fill="#008000"># 134 repositories · 1,958,108 lines written · net 1,603,592</text>
+<text x="24" y="484" font-size="12" fill="#008000"># 134 repositories · 1,959,447 lines written · net 1,604,260</text>
 </g></svg>
