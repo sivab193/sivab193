@@ -40,10 +40,10 @@
 <text clip-path="url(#lightc3)" x="100" y="158" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">repos</tspan><tspan fill="#333333">: </tspan><tspan fill="#098658">112</tspan><tspan fill="#333333">,</tspan><tspan fill="#008000">          // owned, non-fork</tspan></text>
 <text class="fin" style="animation-delay:1.63s" x="88" y="180" text-anchor="end" font-size="12.5" fill="#237893">5</text>
 <clipPath id="lightc4"><rect x="100" y="162" width="0" height="22"><animate attributeName="width" begin="1.63s" dur="0.5s" from="0" to="744" fill="freeze"/></rect></clipPath>
-<text clip-path="url(#lightc4)" x="100" y="180" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">commits</tspan><tspan fill="#333333">: </tspan><tspan fill="#098658">2_086</tspan><tspan fill="#333333">,</tspan></text>
+<text clip-path="url(#lightc4)" x="100" y="180" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">commits</tspan><tspan fill="#333333">: </tspan><tspan fill="#098658">2_119</tspan><tspan fill="#333333">,</tspan></text>
 <text class="fin" style="animation-delay:1.95s" x="88" y="202" text-anchor="end" font-size="12.5" fill="#237893">6</text>
 <clipPath id="lightc5"><rect x="100" y="184" width="0" height="22"><animate attributeName="width" begin="1.95s" dur="0.5s" from="0" to="744" fill="freeze"/></rect></clipPath>
-<text clip-path="url(#lightc5)" x="100" y="202" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">linesOfCode</tspan><tspan fill="#333333">: </tspan><tspan fill="#098658">1_968_147</tspan><tspan fill="#333333">,</tspan><tspan fill="#008000">   // net 1_612_874</tspan></text>
+<text clip-path="url(#lightc5)" x="100" y="202" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">linesOfCode</tspan><tspan fill="#333333">: </tspan><tspan fill="#098658">1_975_850</tspan><tspan fill="#333333">,</tspan><tspan fill="#008000">   // net 1_618_645</tspan></text>
 <text class="fin" style="animation-delay:2.27s" x="88" y="224" text-anchor="end" font-size="12.5" fill="#237893">7</text>
 <clipPath id="lightc6"><rect x="100" y="206" width="0" height="22"><animate attributeName="width" begin="2.27s" dur="0.5s" from="0" to="744" fill="freeze"/></rect></clipPath>
 <text clip-path="url(#lightc6)" x="100" y="224" font-size="14.5"><tspan fill="#333333">  </tspan><tspan fill="#001080">stack</tspan><tspan fill="#333333">: [</tspan><tspan fill="#a31515">"TypeScript"</tspan><tspan fill="#333333">, </tspan><tspan fill="#a31515">"React"</tspan><tspan fill="#333333">, </tspan><tspan fill="#a31515">"Python"</tspan><tspan fill="#333333">, </tspan><tspan fill="#a31515">"AWS"</tspan><tspan fill="#333333">],</tspan></text>
@@ -70,7 +70,7 @@
 <text x="464" y="384" font-size="11" fill="#6a6a6a">36.5%</text>
 <text x="100" y="399" font-size="11.5" fill="#333333">HTML</text>
 <rect x="196" y="387" width="260" height="8" rx="4" fill="#e6e6e6"/>
-<rect x="196" y="387" width="0" height="8" rx="4" fill="#e34c26"><animate attributeName="width" begin="3.82s" dur="0.7s" from="0" to="155" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" values="0;155"/></rect>
+<rect x="196" y="387" width="0" height="8" rx="4" fill="#e34c26"><animate attributeName="width" begin="3.82s" dur="0.7s" from="0" to="154" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" values="0;154"/></rect>
 <text x="464" y="399" font-size="11" fill="#6a6a6a">21.7%</text>
 <text x="100" y="414" font-size="11.5" fill="#333333">Python</text>
 <rect x="196" y="402" width="260" height="8" rx="4" fill="#e6e6e6"/>
@@ -84,41 +84,41 @@
 <rect x="196" y="432" width="260" height="8" rx="4" fill="#e6e6e6"/>
 <rect x="196" y="432" width="0" height="8" rx="4" fill="#A97BFF"><animate attributeName="width" begin="4.18s" dur="0.7s" from="0" to="37" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" values="0;37"/></rect>
 <text x="464" y="444" font-size="11" fill="#6a6a6a">5.2%</text>
-<text x="610" y="364" font-size="11.5" fill="#6a6a6a"><tspan fill="#007acc" font-size="13">1727</tspan> contributions · 1y</text>
+<text x="610" y="364" font-size="11.5" fill="#6a6a6a"><tspan fill="#007acc" font-size="13">1790</tspan> contributions · 1y</text>
 <rect x="610.0" y="434.0" width="5.7" height="2.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.70s"/>
 <rect x="617.7" y="430.8" width="5.7" height="5.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.73s"/>
-<rect x="625.3" y="428.0" width="5.7" height="8.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.76s"/>
+<rect x="625.3" y="428.1" width="5.7" height="7.9" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.76s"/>
 <rect x="633.0" y="432.8" width="5.7" height="3.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.79s"/>
 <rect x="640.7" y="430.0" width="5.7" height="6.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.82s"/>
-<rect x="648.3" y="418.8" width="5.7" height="17.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.85s"/>
-<rect x="656.0" y="400.8" width="5.7" height="35.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.88s"/>
-<rect x="663.7" y="420.4" width="5.7" height="15.6" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.91s"/>
-<rect x="671.3" y="428.4" width="5.7" height="7.6" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.94s"/>
-<rect x="679.0" y="405.2" width="5.7" height="30.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.97s"/>
-<rect x="686.7" y="418.8" width="5.7" height="17.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.00s"/>
-<rect x="694.3" y="425.6" width="5.7" height="10.4" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.03s"/>
+<rect x="648.3" y="418.9" width="5.7" height="17.1" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.85s"/>
+<rect x="656.0" y="401.0" width="5.7" height="35.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.88s"/>
+<rect x="663.7" y="420.5" width="5.7" height="15.5" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.91s"/>
+<rect x="671.3" y="428.5" width="5.7" height="7.5" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.94s"/>
+<rect x="679.0" y="405.4" width="5.7" height="30.6" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:3.97s"/>
+<rect x="686.7" y="418.9" width="5.7" height="17.1" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.00s"/>
+<rect x="694.3" y="425.7" width="5.7" height="10.3" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.03s"/>
 <rect x="702.0" y="376.0" width="5.7" height="60.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.06s"/>
-<rect x="709.7" y="409.6" width="5.7" height="26.4" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.09s"/>
-<rect x="717.3" y="397.6" width="5.7" height="38.4" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.12s"/>
-<rect x="725.0" y="426.0" width="5.7" height="10.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.15s"/>
+<rect x="709.7" y="410.2" width="5.7" height="25.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.09s"/>
+<rect x="717.3" y="397.9" width="5.7" height="38.1" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.12s"/>
+<rect x="725.0" y="426.1" width="5.7" height="9.9" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.15s"/>
 <rect x="732.7" y="434.0" width="5.7" height="2.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.18s"/>
-<rect x="740.3" y="406.0" width="5.7" height="30.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.21s"/>
-<rect x="748.0" y="410.8" width="5.7" height="25.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.24s"/>
-<rect x="755.7" y="403.2" width="5.7" height="32.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.27s"/>
-<rect x="763.3" y="417.2" width="5.7" height="18.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.30s"/>
-<rect x="771.0" y="406.8" width="5.7" height="29.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.33s"/>
-<rect x="778.7" y="403.6" width="5.7" height="32.4" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.36s"/>
+<rect x="740.3" y="406.2" width="5.7" height="29.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.21s"/>
+<rect x="748.0" y="411.0" width="5.7" height="25.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.24s"/>
+<rect x="755.7" y="403.4" width="5.7" height="32.6" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.27s"/>
+<rect x="763.3" y="417.3" width="5.7" height="18.7" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.30s"/>
+<rect x="771.0" y="407.0" width="5.7" height="29.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.33s"/>
+<rect x="778.7" y="403.8" width="5.7" height="32.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.36s"/>
 <rect x="786.3" y="432.0" width="5.7" height="4.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.39s"/>
-<rect x="794.0" y="389.2" width="5.7" height="46.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.42s"/>
-<rect x="801.7" y="414.4" width="5.7" height="21.6" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.45s"/>
+<rect x="794.0" y="389.5" width="5.7" height="46.5" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.42s"/>
+<rect x="801.7" y="414.5" width="5.7" height="21.5" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.45s"/>
 <rect x="809.3" y="381.2" width="5.7" height="54.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.48s"/>
-<rect x="817.0" y="418.8" width="5.7" height="17.2" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.51s"/>
+<rect x="817.0" y="419.3" width="5.7" height="16.7" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.51s"/>
 <rect x="824.7" y="434.0" width="5.7" height="2.0" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.54s"/>
-<rect x="832.3" y="427.2" width="5.7" height="8.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.57s"/>
+<rect x="832.3" y="402.2" width="5.7" height="33.8" rx="1.5" fill="#007acc" opacity="0" class="fin" style="animation-delay:4.57s"/>
 </g>
 <g clip-path="url(#lightwin)">
 <rect x="0" y="456" width="860" height="38" fill="#007acc"/>
 <text x="14" y="473.0" font-size="12" fill="#ffffff">⎇ main <tspan dx="10">↻ 0↓ 0↑</tspan> <tspan dx="10">⊗ 0 ⚠ 0</tspan></text>
-<text x="846" y="473.0" text-anchor="end" font-size="12" fill="#ffffff">⚡ 1,968,147 LOC   TypeScript   1727 contribs   ⟳ updated Dec 22</text>
+<text x="846" y="473.0" text-anchor="end" font-size="12" fill="#ffffff">⚡ 1,975,850 LOC   TypeScript   1790 contribs   ⟳ updated Dec 23</text>
 </g>
 </svg>
