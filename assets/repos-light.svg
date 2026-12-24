@@ -44,7 +44,7 @@
 <text x="472" y="225" font-size="13" fill="#333333">Private</text>
 <circle cx="548" cy="221" r="4" fill="#3178c6"/>
 <text x="560" y="225" font-size="13" fill="#333333">TypeScript</text>
-<text x="836" y="225" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:1.32s">99,571</text>
+<text x="836" y="225" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:1.32s">99,674</text>
 <text x="24" y="261" font-size="13" fill="#237893">5</text>
 <text x="44" y="261" font-size="13.5" fill="#333333">movies-tracker</text>
 <rect x="256" y="248.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
@@ -56,11 +56,11 @@
 <text x="24" y="297" font-size="13" fill="#237893">6</text>
 <text x="44" y="297" font-size="13.5" fill="#333333">SurveyBuilderLLM/backend</text>
 <rect x="256" y="284.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
-<rect x="256" y="284.5" width="0" height="15" rx="7.5" fill="#3572A5"><animate attributeName="width" begin="1.10s" dur="0.8s" from="0" to="73" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;73"/></rect>
+<rect x="256" y="284.5" width="0" height="15" rx="7.5" fill="#3572A5"><animate attributeName="width" begin="1.10s" dur="0.8s" from="0" to="74" fill="freeze" calcMode="spline" keySplines="0.2 0.85 0.25 1" keyTimes="0;1" values="0;74"/></rect>
 <text x="472" y="297" font-size="13" fill="#333333">Private</text>
 <circle cx="548" cy="293" r="4" fill="#3572A5"/>
 <text x="560" y="297" font-size="13" fill="#333333">Python</text>
-<text x="836" y="297" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:1.60s">71,724</text>
+<text x="836" y="297" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:1.60s">71,971</text>
 <text x="24" y="333" font-size="13" fill="#237893">7</text>
 <text x="44" y="333" font-size="13.5" fill="#333333">citybus-tracker</text>
 <rect x="256" y="320.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
@@ -84,7 +84,7 @@
 <text x="472" y="405" font-size="13" fill="#333333">Private</text>
 <circle cx="548" cy="401" r="4" fill="#3178c6"/>
 <text x="560" y="405" font-size="13" fill="#333333">TypeScript</text>
-<text x="836" y="405" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:2.02s">41,375</text>
+<text x="836" y="405" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:2.02s">41,498</text>
 <text x="24" y="441" font-size="13" fill="#237893">10</text>
 <text x="44" y="441" font-size="13.5" fill="#333333">artifact-foundry</text>
 <rect x="256" y="428.5" width="200" height="15" rx="7.5" fill="#e6e6e6"/>
@@ -93,5 +93,5 @@
 <circle cx="548" cy="437" r="4" fill="#3178c6"/>
 <text x="560" y="441" font-size="13" fill="#333333">TypeScript</text>
 <text x="836" y="441" text-anchor="end" font-size="13" fill="#001080" class="fin" style="animation-delay:2.16s">39,660</text>
-<text x="24" y="484" font-size="12" fill="#008000"># 135 repositories · 1,975,850 lines written · net 1,618,645</text>
+<text x="24" y="484" font-size="12" fill="#008000"># 136 repositories · 1,977,062 lines written · net 1,619,643</text>
 </g></svg>
